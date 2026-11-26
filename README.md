@@ -24,11 +24,17 @@ I'm interested in digital forensics, network security and blockchain analysis.
 - **Development:** Java, JavaScript, HTML5, CSS3, Bash, Visual Studio Code
 - **Systems & Planning:** Linux, VirtualBox, KeePassXC, Jira (Agile/Kanban), Visio
 
+## 🚀 Featured Cyber & Forensics Projects
+- **[ForensicTriage](https://github.com/ItzAHMEDm/ForensicTriage)** — Read-only digital forensics CLI computing SHA-256/MD5 chain-of-custody manifests, magic-byte anomaly checks, and IOC reports.
+- **[NetWatch-SOC](https://github.com/ItzAHMEDm/NetWatch-SOC)** — Auth-log & network-flow anomaly triage tool detecting SSH brute force (T1110), port scans (T1046), and high-risk ports (T1571).
+- **[ChainTrace](https://github.com/ItzAHMEDm/ChainTrace)** — EVM on-chain fund-flow forensics CLI for tracing inflows/outflows and flagging rapid peel-chain pass-through hops.
+
 ## 🔗 Blockchain & On-Chain Analysis
 I trace fund flows and wallet activity on-chain using Arkham and block explorers such
 as Etherscan, and I'm keen to build this into blockchain forensics alongside my degree.
 
 ## 📫 Contact
+- Portfolio: [ahmedmuhammad.me](https://ahmedmuhammad.me)
 - LinkedIn: [Muhammad Ahmed](https://www.linkedin.com/in/ahmed-muhammad-aa9b8930b/)
 
 ---
